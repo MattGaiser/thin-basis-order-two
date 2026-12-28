@@ -1,5 +1,9 @@
 # A thin basis of order two at Stöhr's constant: Lean 4 formalization
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25714179.svg)](https://doi.org/10.5281/zenodo.25714179)
+
+Paper (preprint): https://doi.org/10.5281/zenodo.25714179
+
 ## The statement
 
 > There is a set A of positive integers such that
@@ -123,6 +127,22 @@ the two formalized results.
 
 
 Comments in the Lean files sometimes refer to internal working notes (for example `proof.md` or `layers.md`) and to the AI agents that wrote each file. Those notes are not included. Comments have no effect on what Lean checks.
+
+
+## How to cite
+
+Matt Gaiser, *A thin basis of order two attaining Stöhr's constant (with a Lean 4 formalization)*, preprint, Zenodo, 2026. https://doi.org/10.5281/zenodo.25714179
+
+```bibtex
+@misc{gaiser2026thinbasis,
+  author    = {Gaiser, Matt},
+  title     = {A thin basis of order two attaining St{\"o}hr's constant (with a {Lean} 4 formalization)},
+  year      = {2026},
+  publisher = {Zenodo},
+  doi       = {10.5281/zenodo.25714179},
+  url       = {https://doi.org/10.5281/zenodo.25714179}
+}
+```
 
 ## License
 
