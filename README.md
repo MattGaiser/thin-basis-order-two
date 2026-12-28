@@ -1,8 +1,8 @@
 # A thin basis of order two at Stöhr's constant: Lean 4 formalization
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25714179.svg)](https://doi.org/10.5281/zenodo.25714179)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25714178.svg)](https://doi.org/10.5281/zenodo.25714178)
 
-Paper (preprint): https://doi.org/10.5281/zenodo.25714179
+Paper (preprint, all versions): https://doi.org/10.5281/zenodo.25714178 (v1.1: https://doi.org/10.5281/zenodo.25720192)
 
 ## The statement
 
@@ -168,7 +168,7 @@ Comments in the Lean files sometimes refer to internal working notes (for exampl
 
 ## How to cite
 
-Matt Gaiser, *A thin basis of order two attaining Stöhr's constant (with a Lean 4 formalization)*, preprint, Zenodo, 2026. https://doi.org/10.5281/zenodo.25714179
+Matt Gaiser, *A thin basis of order two attaining Stöhr's constant (with a Lean 4 formalization)*, preprint, Zenodo, 2026. https://doi.org/10.5281/zenodo.25714178
 
 ```bibtex
 @misc{gaiser2026thinbasis,
@@ -176,8 +176,8 @@ Matt Gaiser, *A thin basis of order two attaining Stöhr's constant (with a Lean
   title     = {A thin basis of order two attaining St{\"o}hr's constant (with a {Lean} 4 formalization)},
   year      = {2026},
   publisher = {Zenodo},
-  doi       = {10.5281/zenodo.25714179},
-  url       = {https://doi.org/10.5281/zenodo.25714179}
+  doi       = {10.5281/zenodo.25714178},
+  url       = {https://doi.org/10.5281/zenodo.25714178}
 }
 ```
 
