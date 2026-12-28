@@ -1,0 +1,1005 @@
+== 2026-12-28T12:00:21Z judge=comparator-v4.33.0 config=config-thin.json
+{
+  "challenge_module": "Statement",
+  "solution_module": "Basis.Main",
+  "theorem_names": ["thin_basis_order_two"],
+  "permitted_axioms": ["propext", "Quot.sound", "Classical.choice"],
+  "enable_nanoda": true
+}
+== project HEAD 28c48ae597055329326934a9451649c74fcb6aa0; status:
+ M lakefile.lean
+189aee0fa48dc825f6e1677b70c07dfd3d7204fbefdb3255585d38c9386285ef  reference/Corollary.lean
+3f6bcd71b740192db91575bf820dac8eb60c7dfe5861bbc6b30f15b0dafce7bc  reference/Statement.lean
+57f4815665e1ed3213ea6c076a40c8ed32eec4dd6217946f6575e251bb6bde1a  Basis/Main.lean
+602613e03ded8e0f36f49da10a8dc5aeacdcab7ab84f7572ec82f6f5ca3c8d1e  lakefile.lean
+2af865212dfd119fd84091ec618ddccf35f71078bf8d3a7ed76e1be9b71d734f  lake-manifest.json
+3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71  lean-toolchain
+2606a0c6b5209ac522ae51f8f530c56b58ee70fb5f53245e3cc24a98cf55c697  /home/lts/tb-comparator/tools/bin/comparator-v4.33.0
+805ab4cc6a88dcef109644d201c3142261f524aecaf58b04913a9f029e21e9b5  /home/lts/tb-comparator/tools/bin/lean4export
+0093bc581d63e03d8c7ac6822336b17853be698af92bf650d904c18c0e8d54e3  /home/lts/tb-comparator/tools/bin/nanoda_bin
+f88f0a106072a5cabae190b6733473500d83092649a815b60f6c2190d18082c7  /home/lts/tb-comparator/tools/bin/landrun
+no project build artifacts before run
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+== command: systemd-run --property=RestrictAddressFamilies=~AF_UNIX --user --pipe --wait ... lake env comparator-v4.33.0 config-thin.json
+Running as unit: run-u3.service; invocation ID: 3bbc0950f6ee43a8b0d127c29af3950b
+Building Statement
+[landrun:warn] 2026/12/28 12:00:27 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+⚠ [8706/8707] Built Statement (89s)
+warning: reference/Statement.lean:15:8: declaration uses `sorry`
+Build completed successfully (8707 jobs).
+[landrun:warn] 2026/12/28 12:02:21 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+Exporting #[Nat, String, String.mk, Char, Quot, Quot.mk, Quot.lift, Quot.ind, thin_basis_order_two, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce] from Statement
+Building Basis.Main
+[landrun:warn] 2026/12/28 12:02:38 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+✔ [8706/8805] Built Basis.ArithSpec (66s)
+✔ [8707/8805] Built Basis.IntervalColoring (68s)
+✔ [8708/8805] Built Basis.Interfaces (68s)
+✔ [8709/8805] Built Basis.Profile (73s)
+✔ [8710/8805] Built Basis.PieceCount (73s)
+⚠ [8711/8805] Built Basis.FinProb (77s)
+warning: Basis/FinProb.lean:35:0: automatically included section variable(s) unused in theorem `Basis.avg_add'`:
+  [Nonempty Ω]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty Ω] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Basis/FinProb.lean:49:0: automatically included section variable(s) unused in theorem `Basis.avg_smul`:
+  [Nonempty Ω]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty Ω] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Basis/FinProb.lean:152:0: automatically included section variable(s) unused in theorem `Basis.avg_mul_of_disjoint`:
+  [(i : ι) → DecidableEq (E i)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [(i : ι) → DecidableEq (E i)] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Basis/FinProb.lean:281:0: automatically included section variable(s) unused in theorem `Basis.avg_shift_coord`:
+  [(i : ι) → DecidableEq (E i)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [(i : ι) → DecidableEq (E i)] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+✔ [8712/8805] Built Basis.Phase (79s)
+⚠ [8713/8805] Built Basis.Sparse.Blocks (83s)
+warning: Basis/Sparse/Blocks.lean:27:5: Variable name `hcl'` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hcl'
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+✔ [8714/8805] Built Basis.LocalLemma (85s)
+⚠ [8715/8805] Built Basis.Tuning (86s)
+warning: Basis/Tuning.lean:78:70: Unused tactic linter: `push_cast` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [8716/8805] Built Basis.Sparse.Digits (88s)
+warning: Basis/Sparse/Digits.lean:36:14: Variable name `hr` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hr
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Basis/Sparse/Digits.lean:52:14: Variable name `i` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _i
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Basis/Sparse/Digits.lean:189:5: Variable name `hx` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hx
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Basis/Sparse/Digits.lean:189:31: Variable name `hy` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hy
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+✔ [8717/8805] Built Basis.SparseInputs (24s)
+⚠ [8718/8805] Built Basis.Sparse.Count (26s)
+warning: Basis/Sparse/Count.lean:22:46: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+warning: Basis/Sparse/Count.lean:27:46: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+warning: Basis/Sparse/Count.lean:78:0: automatically included section variable(s) unused in theorem `Basis.Sparse.card_filter_exists_le`:
+  [Fintype ι]
+  [DecidableEq ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype ι] [DecidableEq ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+✔ [8719/8805] Built Basis.RLDefs (25s)
+✔ [8720/8805] Built Basis.Asm.Layers (20s)
+✔ [8721/8805] Built Basis.StepConv (22s)
+✔ [8722/8805] Built Basis.Kronecker (96s)
+⚠ [8723/8805] Built Basis.Sparse.Field (101s)
+warning: Basis/Sparse/Field.lean:194:2: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+✔ [8724/8805] Built Basis.Sparse.Construction (23s)
+✔ [8725/8805] Built Basis.SparseAlgebra (25s)
+✔ [8726/8805] Built Basis.Asm.DensityDefs (23s)
+⚠ [8727/8805] Built Basis.RLDet (24s)
+warning: Basis/RLDet.lean:22:20: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Basis/RLDet.lean:40:2: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Basis/RLDet.lean:110:26: This simp argument is unused:
+  vN
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [vstep, cell, Ncoord]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Basis/RLDet.lean:123:26: This simp argument is unused:
+  vN
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [vstep, cell, Ncoord]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+✔ [8728/8805] Built Basis.PrimeCluster (26s)
+✔ [8729/8805] Built Basis.Arith.Kfin (23s)
+⚠ [8730/8805] Built Basis.RLNum (124s)
+warning: Basis/RLNum.lean:8:73: Variable name `hε` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hε
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [8731/8805] Built Basis.Sparse.Lattice (125s)
+warning: Basis/Sparse/Lattice.lean:30:32: Variable name `hm0` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hm0
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+✔ [8732/8805] Built Basis.Asm.LayersSpec (33s)
+ℹ [8733/8805] Built Basis.StepConv2 (37s)
+info: Basis/StepConv2.lean:39:24: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+info: Basis/StepConv2.lean:61:24: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+✔ [8734/8805] Built Basis.Asm.AssignSpec (16s)
+✔ [8735/8805] Built Basis.Arith.Prm (18s)
+✔ [8736/8805] Built Basis.Sparse.Elements (28s)
+⚠ [8737/8805] Built Basis.Reduction (150s)
+warning: Basis/Reduction.lean:58:25: Variable name `h0` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _h0
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Basis/Reduction.lean:58:38: Variable name `h1` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _h1
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Basis/Reduction.lean:122:51: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+warning: Basis/Reduction.lean:189:17: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Basis/Reduction.lean:221:45: Variable name `hC` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hC
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [8738/8805] Built Basis.RLEdge1 (31s)
+warning: Basis/RLEdge1.lean:45:17: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+✔ [8739/8805] Built Basis.Asm.Assign1 (25s)
+✔ [8740/8805] Built Basis.Asm.Params1 (26s)
+✔ [8741/8805] Built Basis.Arith.Ctx (23s)
+✔ [8742/8805] Built Basis.Asm.Density1 (36s)
+⚠ [8743/8805] Built Basis.Asm.Assign2 (16s)
+warning: Basis/Asm/Assign2.lean:90:35: Unused tactic linter: `push_cast` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Basis/Asm/Assign2.lean:193:14: Variable name `H` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _H
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+✔ [8744/8805] Built Basis.Arith.Lem (17s)
+✔ [8745/8805] Built Basis.Patch (31s)
+⚠ [8746/8805] Built Basis.Sparse.Recovery (42s)
+warning: Basis/Sparse/Recovery.lean:33:2: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: Basis/Sparse/Recovery.lean:137:4: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: Basis/Sparse/Recovery.lean:253:67: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [8747/8805] Built Basis.Corollary (33s)
+warning: Basis/Corollary.lean:56:24: This simp argument is unused:
+  cnt_le_self
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+✔ [8748/8805] Built Basis.Asm.Density2 (17s)
+✔ [8749/8805] Built Basis.Asm.Assign3 (14s)
+✔ [8750/8805] Built Basis.Arith.Step1 (12s)
+✔ [8751/8805] Built Basis.Asm.Final1 (15s)
+⚠ [8752/8805] Built Basis.Sparse.S2 (16s)
+warning: Basis/Sparse/S2.lean:191:79: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [8753/8805] Built Basis.Count (19s)
+warning: Basis/Count.lean:19:28: Variable name `hX` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hX
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Basis/Count.lean:100:17: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Basis/Count.lean:127:18: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+✔ [8754/8805] Built Basis.Asm.Assign4 (15s)
+✔ [8755/8805] Built Basis.Arith.Step2 (14s)
+⚠ [8756/8805] Built Basis.RLMacro (83s)
+warning: Basis/RLMacro.lean:49:0: automatically included section variable(s) unused in theorem `Basis.RL.sum_cell_conv`:
+  [Fintype ι]
+  [DecidableEq ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype ι] [DecidableEq ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Basis/RLMacro.lean:74:0: automatically included section variable(s) unused in theorem `Basis.RL.cmac_conv`:
+  [Fintype ι]
+  [DecidableEq ι]
+  [NeZero Q]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype ι] [DecidableEq ι] [NeZero Q] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Basis/RLMacro.lean:134:0: automatically included section variable(s) unused in theorem `Basis.RL.Ysum_eq`:
+  [Fintype ι]
+  [DecidableEq ι]
+  [NeZero Q]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype ι] [DecidableEq ι] [NeZero Q] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Basis/RLMacro.lean:139:0: automatically included section variable(s) unused in theorem `Basis.RL.cell_lo_lt`:
+  [Fintype ι]
+  [DecidableEq ι]
+  [NeZero Q]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype ι] [DecidableEq ι] [NeZero Q] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Basis/RLMacro.lean:143:84: Variable name `hwB` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hwB
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Basis/RLMacro.lean:183:20: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Basis/RLMacro.lean:186:20: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Basis/RLMacro.lean:244:29: Variable name `p` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _p
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Basis/RLMacro.lean:249:6: `MeasureTheory.integral_finset_sum` has been deprecated: Use `MeasureTheory.integral_finsetSum` instead
+warning: Basis/RLMacro.lean:255:20: `MeasureTheory.integral_finset_sum` has been deprecated: Use `MeasureTheory.integral_finsetSum` instead
+warning: Basis/RLMacro.lean:262:0: automatically included section variable(s) unused in theorem `Basis.RL.cell_mass`:
+  [Fintype ι]
+  [DecidableEq ι]
+  [NeZero Q]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype ι] [DecidableEq ι] [NeZero Q] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Basis/RLMacro.lean:273:0: automatically included section variable(s) unused in theorem `Basis.RL.Ysum_as_filter`:
+  [Fintype ι]
+  [DecidableEq ι]
+  [NeZero Q]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype ι] [DecidableEq ι] [NeZero Q] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Basis/RLMacro.lean:284:0: automatically included section variable(s) unused in theorem `Basis.RL.Yret_integrable`:
+  [Fintype ι]
+  [DecidableEq ι]
+  [NeZero Q]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype ι] [DecidableEq ι] [NeZero Q] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Basis/RLMacro.lean:287:0: automatically included section variable(s) unused in theorem `Basis.RL.Ynon_integrable`:
+  [Fintype ι]
+  [DecidableEq ι]
+  [NeZero Q]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype ι] [DecidableEq ι] [NeZero Q] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Basis/RLMacro.lean:290:0: automatically included section variable(s) unused in theorem `Basis.RL.cell_conv_nonneg`:
+  [Fintype ι]
+  [DecidableEq ι]
+  [NeZero Q]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype ι] [DecidableEq ι] [NeZero Q] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Basis/RLMacro.lean:293:0: automatically included section variable(s) unused in theorem `Basis.RL.cell_support`:
+  [Fintype ι]
+  [DecidableEq ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype ι] [DecidableEq ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Basis/RLMacro.lean:314:0: automatically included section variable(s) unused in theorem `Basis.RL.card_filter_eq_le`:
+  [Fintype ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [8757/8805] Built Basis.Asm.Assign5 (12s)
+warning: Basis/Asm/Assign5.lean:28:30: This simp argument is unused:
+  Int.emod_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Int.ModEq]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Basis/Asm/Assign5.lean:187:36: This simp argument is unused:
+  add_right_inj
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [sobj, Prod.mk.injEq, add_left_inj] at e2
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [8758/8805] Built Basis.Sparse.Diff (19s)
+warning: Basis/Sparse/Diff.lean:67:55: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Basis/Sparse/Diff.lean:201:64: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+warning: Basis/Sparse/Diff.lean:230:2: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: Basis/Sparse/Diff.lean:227:25: Variable name `hi` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hi
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+✔ [8759/8805] Built Basis.Arith.Step3 (17s)
+⚠ [8760/8805] Built Basis.Asm.Density3 (44s)
+warning: Basis/Asm/Density3.lean:132:36: `MeasureTheory.integrable_finset_sum` has been deprecated: Use `MeasureTheory.integrable_finsetSum` instead
+warning: Basis/Asm/Density3.lean:148:6: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Basis/Asm/Density3.lean:185:8: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Basis/Asm/Density3.lean:194:8: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Basis/Asm/Density3.lean:203:8: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+⚠ [8761/8805] Built Basis.Arith.Build (12s)
+warning: Basis/Arith/Build.lean:18:50: Variable name `h` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _h
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Basis/Arith/Build.lean:22:45: Variable name `h` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _h
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [8762/8805] Built Basis.Sparse.Shift (17s)
+warning: Basis/Sparse/Shift.lean:166:6: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: Basis/Sparse/Shift.lean:201:4: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [8763/8805] Built Basis.RLVert (23s)
+warning: Basis/RLVert.lean:14:15: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Basis/RLVert.lean:89:29: This simp argument is unused:
+  dif_pos h
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [h, if_true]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Basis/RLVert.lean:149:20: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Basis/RLVert.lean:171:21: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Basis/RLVert.lean:252:22: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Basis/RLVert.lean:264:22: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+⚠ [8764/8805] Built Basis.Asm.Assign6 (23s)
+warning: Basis/Asm/Assign6.lean:143:51: This simp argument is unused:
+  du_enc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [S, if_pos (C.finV_enc hu hf), dc_enc, Prod.mk.eta]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Basis/Asm/Assign6.lean:143:59: This simp argument is unused:
+  Prod.mk.eta
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [S, if_pos (C.finV_enc hu hf), dc_enc, du_enc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Basis/Asm/Assign6.lean:148:11: Variable name `H` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _H
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Basis/Asm/Assign6.lean:171:23: Variable name `hab` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hab
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [8765/8805] Built Basis.Asm.Density4 (14s)
+warning: Basis/Asm/Density4.lean:90:7: `MeasureTheory.integrable_finset_sum` has been deprecated: Use `MeasureTheory.integrable_finsetSum` instead
+warning: Basis/Asm/Density4.lean:94:6: `MeasureTheory.integrable_finset_sum` has been deprecated: Use `MeasureTheory.integrable_finsetSum` instead
+warning: Basis/Asm/Density4.lean:99:13: `MeasureTheory.integrable_finset_sum` has been deprecated: Use `MeasureTheory.integrable_finsetSum` instead
+warning: Basis/Asm/Density4.lean:121:27: `MeasureTheory.integrable_finset_sum` has been deprecated: Use `MeasureTheory.integrable_finsetSum` instead
+⚠ [8766/8805] Built Basis.Arith.Cover1 (15s)
+warning: Basis/Arith/Cover1.lean:50:25: Variable name `p` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _p
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [8767/8805] Built Basis.Asm.Density5 (19s)
+warning: Basis/Asm/Density5.lean:40:36: `MeasureTheory.integrable_finset_sum` has been deprecated: Use `MeasureTheory.integrable_finsetSum` instead
+warning: Basis/Asm/Density5.lean:41:6: `MeasureTheory.integrable_finset_sum` has been deprecated: Use `MeasureTheory.integrable_finsetSum` instead
+warning: Basis/Asm/Density5.lean:51:30: `MeasureTheory.integrable_finset_sum` has been deprecated: Use `MeasureTheory.integrable_finsetSum` instead
+warning: Basis/Asm/Density5.lean:51:65: `MeasureTheory.integrable_finset_sum` has been deprecated: Use `MeasureTheory.integrable_finsetSum` instead
+warning: Basis/Asm/Density5.lean:52:34: `MeasureTheory.integrable_finset_sum` has been deprecated: Use `MeasureTheory.integrable_finsetSum` instead
+warning: Basis/Asm/Density5.lean:52:69: `MeasureTheory.integrable_finset_sum` has been deprecated: Use `MeasureTheory.integrable_finsetSum` instead
+warning: Basis/Asm/Density5.lean:57:44: `MeasureTheory.integrable_finset_sum` has been deprecated: Use `MeasureTheory.integrable_finsetSum` instead
+warning: Basis/Asm/Density5.lean:114:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Basis/Asm/Density5.lean:116:20: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Basis/Asm/Density5.lean:121:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Basis/Asm/Density5.lean:123:20: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Basis/Asm/Density5.lean:162:16: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Basis/Asm/Density5.lean:176:16: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+✔ [8768/8805] Built Basis.Asm.Assign7 (24s)
+✔ [8769/8805] Built Basis.Arith.Cover2 (16s)
+⚠ [8770/8805] Built Basis.Sparse.Assemble (32s)
+warning: Basis/Sparse/Assemble.lean:148:6: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: Basis/Sparse/Assemble.lean:31:28: Variable name `hε` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hε
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [8771/8805] Built Basis.Asm.Density6 (13s)
+warning: Basis/Asm/Density6.lean:30:2: `MeasureTheory.integrable_finset_sum` has been deprecated: Use `MeasureTheory.integrable_finsetSum` instead
+warning: Basis/Asm/Density6.lean:30:37: `MeasureTheory.integrable_finset_sum` has been deprecated: Use `MeasureTheory.integrable_finsetSum` instead
+warning: Basis/Asm/Density6.lean:33:2: `MeasureTheory.integrable_finset_sum` has been deprecated: Use `MeasureTheory.integrable_finsetSum` instead
+warning: Basis/Asm/Density6.lean:33:37: `MeasureTheory.integrable_finset_sum` has been deprecated: Use `MeasureTheory.integrable_finsetSum` instead
+warning: Basis/Asm/Density6.lean:36:9: `MeasureTheory.integrable_finset_sum` has been deprecated: Use `MeasureTheory.integrable_finsetSum` instead
+warning: Basis/Asm/Density6.lean:36:44: `MeasureTheory.integrable_finset_sum` has been deprecated: Use `MeasureTheory.integrable_finsetSum` instead
+warning: Basis/Asm/Density6.lean:64:16: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Basis/Asm/Density6.lean:181:51: Variable name `hk` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hk
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [8772/8805] Built Basis.Asm.Assign8 (12s)
+warning: Basis/Asm/Assign8.lean:133:15: Variable name `H` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _H
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [8773/8805] Built Basis.RLConv (43s)
+warning: Basis/RLConv.lean:218:25: Unused tactic linter: `push_cast` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Basis/RLConv.lean:261:15: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Basis/RLConv.lean:265:0: automatically included section variable(s) unused in theorem `Basis.RL.Cfg.good_pow_ht`:
+  hβ
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit hβ in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [8774/8805] Built Basis.Asm.Density7 (12s)
+warning: Basis/Asm/Density7.lean:23:50: Variable name `s` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _s
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Basis/Asm/Density7.lean:55:30: `MeasureTheory.integrable_finset_sum` has been deprecated: Use `MeasureTheory.integrable_finsetSum` instead
+warning: Basis/Asm/Density7.lean:55:65: `MeasureTheory.integrable_finset_sum` has been deprecated: Use `MeasureTheory.integrable_finsetSum` instead
+warning: Basis/Asm/Density7.lean:57:30: `MeasureTheory.integrable_finset_sum` has been deprecated: Use `MeasureTheory.integrable_finsetSum` instead
+warning: Basis/Asm/Density7.lean:57:65: `MeasureTheory.integrable_finset_sum` has been deprecated: Use `MeasureTheory.integrable_finsetSum` instead
+warning: Basis/Asm/Density7.lean:109:46: `MeasureTheory.integrable_finset_sum` has been deprecated: Use `MeasureTheory.integrable_finsetSum` instead
+warning: Basis/Asm/Density7.lean:114:46: `MeasureTheory.integrable_finset_sum` has been deprecated: Use `MeasureTheory.integrable_finsetSum` instead
+✔ [8775/8805] Built Basis.RLCdf (14s)
+⚠ [8776/8805] Built Basis.RLEdge2 (16s)
+warning: Basis/RLEdge2.lean:139:20: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+⚠ [8777/8805] Built Basis.Sparse.Main (35s)
+warning: Basis/Sparse/Main.lean:28:2: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+✔ [8778/8805] Built Basis.Arith.Main (37s)
+✔ [8779/8805] Built Basis.Asm.Density8 (16s)
+⚠ [8780/8805] Built Basis.RLEdge3 (15s)
+warning: Basis/RLEdge3.lean:27:75: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+warning: Basis/RLEdge3.lean:112:22: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Basis/RLEdge3.lean:152:31: Variable name `hC` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hC
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Basis/RLEdge3.lean:210:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+⚠ [8781/8805] Built Basis.Asm.Mass (9.7s)
+warning: Basis/Asm/Mass.lean:10:34: Variable name `h` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _h
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Basis/Asm/Mass.lean:63:8: `MeasureTheory.integral_finset_sum` has been deprecated: Use `MeasureTheory.integral_finsetSum` instead
+warning: Basis/Asm/Mass.lean:113:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+⚠ [8782/8805] Built Basis.Asm.Assign9 (38s)
+warning: Basis/Asm/Assign9.lean:106:59: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+✔ [8783/8805] Built Basis.Asm.Density (16s)
+⚠ [8784/8805] Built Basis.Asm.Assign10 (16s)
+warning: Basis/Asm/Assign10.lean:163:47: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+⚠ [8785/8805] Built Basis.RLEdge4 (23s)
+warning: Basis/RLEdge4.lean:308:6: Unused tactic linter: `push_cast` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [8786/8805] Built Basis.Asm.Final2 (23s)
+warning: Basis/Asm/Final2.lean:12:67: Variable name `hτ0` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hτ0
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [8787/8805] Built Basis.Asm.Assign11 (18s)
+warning: Basis/Asm/Assign11.lean:18:23: Variable name `h` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _h
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Basis/Asm/Assign11.lean:75:23: Variable name `q` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _q
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+✔ [8788/8805] Built Basis.RLDep (16s)
+✔ [8789/8805] Built Basis.Asm.Final3 (17s)
+✔ [8790/8805] Built Basis.RLSpec (13s)
+⚠ [8791/8805] Built Basis.Asm.Assign12 (33s)
+warning: Basis/Asm/Assign12.lean:158:36: This simp argument is unused:
+  bobj
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [8792/8805] Built Basis.RLMain (19s)
+warning: Basis/RLMain.lean:18:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Basis/RLMain.lean:13:75: Variable name `hp` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hp
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Basis/RLMain.lean:48:24: Variable name `a` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _a
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Basis/RLMain.lean:48:53: Variable name `b` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _b
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Basis/RLMain.lean:49:38: Variable name `s` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _s
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Basis/RLMain.lean:167:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+⚠ [8793/8805] Built Basis.Asm.Final4 (38s)
+warning: Basis/Asm/Final4.lean:45:2: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+⚠ [8794/8805] Built Basis.Asm.Assign13 (17s)
+warning: Basis/Asm/Assign13.lean:13:57: Variable name `hθ` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hθ
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Basis/Asm/Assign13.lean:146:9: `continuous_finset_sum` has been deprecated: Use `continuous_finsetSum` instead
+warning: Basis/Asm/Assign13.lean:146:45: `continuous_finset_sum` has been deprecated: Use `continuous_finsetSum` instead
+⚠ [8795/8805] Built Basis.Asm.Assign14 (10s)
+warning: Basis/Asm/Assign14.lean:41:14: Variable name `H` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _H
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Basis/Asm/Assign14.lean:44:14: Variable name `H` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _H
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Basis/Asm/Assign14.lean:52:15: Variable name `H` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _H
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Basis/Asm/Assign14.lean:52:57: Variable name `hσ` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hσ
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Basis/Asm/Assign14.lean:92:18: Variable name `H` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _H
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Basis/Asm/Assign14.lean:92:40: Variable name `hB` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hB
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Basis/Asm/Assign14.lean:92:67: Variable name `hσ` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hσ
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [8796/8805] Built Basis.Asm.Final5 (39s)
+warning: Basis/Asm/Final5.lean:137:5: Variable name `hDC` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hDC
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [8797/8805] Built Basis.Asm.Assign15 (26s)
+warning: Basis/Asm/Assign15.lean:73:14: Variable name `H` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _H
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [8798/8805] Built Basis.Asm.Assign16 (13s)
+warning: Basis/Asm/Assign16.lean:68:35: `MeasureTheory.integrable_finset_sum` has been deprecated: Use `MeasureTheory.integrable_finsetSum` instead
+warning: Basis/Asm/Assign16.lean:69:4: `MeasureTheory.integrable_finset_sum` has been deprecated: Use `MeasureTheory.integrable_finsetSum` instead
+warning: Basis/Asm/Assign16.lean:68:64: Variable name `x` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _x
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Basis/Asm/Assign16.lean:69:33: Variable name `y` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _y
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Basis/Asm/Assign16.lean:73:2: `MeasureTheory.integrable_finset_sum` has been deprecated: Use `MeasureTheory.integrable_finsetSum` instead
+warning: Basis/Asm/Assign16.lean:73:38: `MeasureTheory.integrable_finset_sum` has been deprecated: Use `MeasureTheory.integrable_finsetSum` instead
+warning: Basis/Asm/Assign16.lean:80:9: `MeasureTheory.integrable_finset_sum` has been deprecated: Use `MeasureTheory.integrable_finsetSum` instead
+warning: Basis/Asm/Assign16.lean:80:45: `MeasureTheory.integrable_finset_sum` has been deprecated: Use `MeasureTheory.integrable_finsetSum` instead
+warning: Basis/Asm/Assign16.lean:83:10: `MeasureTheory.integrable_finset_sum` has been deprecated: Use `MeasureTheory.integrable_finsetSum` instead
+warning: Basis/Asm/Assign16.lean:83:46: `MeasureTheory.integrable_finset_sum` has been deprecated: Use `MeasureTheory.integrable_finsetSum` instead
+warning: Basis/Asm/Assign16.lean:84:6: `MeasureTheory.integrable_finset_sum` has been deprecated: Use `MeasureTheory.integrable_finsetSum` instead
+warning: Basis/Asm/Assign16.lean:84:42: `MeasureTheory.integrable_finset_sum` has been deprecated: Use `MeasureTheory.integrable_finsetSum` instead
+warning: Basis/Asm/Assign16.lean:91:6: `MeasureTheory.integral_finset_sum` has been deprecated: Use `MeasureTheory.integral_finsetSum` instead
+warning: Basis/Asm/Assign16.lean:91:40: `MeasureTheory.integrable_finset_sum` has been deprecated: Use `MeasureTheory.integrable_finsetSum` instead
+warning: Basis/Asm/Assign16.lean:94:12: `MeasureTheory.integrable_finset_sum` has been deprecated: Use `MeasureTheory.integrable_finsetSum` instead
+warning: Basis/Asm/Assign16.lean:94:48: `MeasureTheory.integrable_finset_sum` has been deprecated: Use `MeasureTheory.integrable_finsetSum` instead
+warning: Basis/Asm/Assign16.lean:95:8: `MeasureTheory.integrable_finset_sum` has been deprecated: Use `MeasureTheory.integrable_finsetSum` instead
+warning: Basis/Asm/Assign16.lean:95:44: `MeasureTheory.integrable_finset_sum` has been deprecated: Use `MeasureTheory.integrable_finsetSum` instead
+warning: Basis/Asm/Assign16.lean:134:12: `MeasureTheory.integral_finset_sum` has been deprecated: Use `MeasureTheory.integral_finsetSum` instead
+warning: Basis/Asm/Assign16.lean:137:16: `MeasureTheory.integrable_finset_sum` has been deprecated: Use `MeasureTheory.integrable_finsetSum` instead
+warning: Basis/Asm/Assign16.lean:137:52: `MeasureTheory.integrable_finset_sum` has been deprecated: Use `MeasureTheory.integrable_finsetSum` instead
+warning: Basis/Asm/Assign16.lean:138:12: `MeasureTheory.integrable_finset_sum` has been deprecated: Use `MeasureTheory.integrable_finsetSum` instead
+warning: Basis/Asm/Assign16.lean:141:12: `MeasureTheory.integral_finset_sum` has been deprecated: Use `MeasureTheory.integral_finsetSum` instead
+warning: Basis/Asm/Assign16.lean:144:16: `MeasureTheory.integrable_finset_sum` has been deprecated: Use `MeasureTheory.integrable_finsetSum` instead
+warning: Basis/Asm/Assign16.lean:144:52: `MeasureTheory.integrable_finset_sum` has been deprecated: Use `MeasureTheory.integrable_finsetSum` instead
+warning: Basis/Asm/Assign16.lean:147:12: `MeasureTheory.integral_finset_sum` has been deprecated: Use `MeasureTheory.integral_finsetSum` instead
+warning: Basis/Asm/Assign16.lean:150:16: `MeasureTheory.integrable_finset_sum` has been deprecated: Use `MeasureTheory.integrable_finsetSum` instead
+warning: Basis/Asm/Assign16.lean:153:12: `MeasureTheory.integral_finset_sum` has been deprecated: Use `MeasureTheory.integral_finsetSum` instead
+warning: Basis/Asm/Assign16.lean:160:12: `MeasureTheory.integral_finset_sum` has been deprecated: Use `MeasureTheory.integral_finsetSum` instead
+warning: Basis/Asm/Assign16.lean:163:16: `MeasureTheory.integrable_finset_sum` has been deprecated: Use `MeasureTheory.integrable_finsetSum` instead
+warning: Basis/Asm/Assign16.lean:168:12: `MeasureTheory.integral_finset_sum` has been deprecated: Use `MeasureTheory.integral_finsetSum` instead
+warning: Basis/Asm/Assign16.lean:222:12: `MeasureTheory.integral_finset_sum` has been deprecated: Use `MeasureTheory.integral_finsetSum` instead
+warning: Basis/Asm/Assign16.lean:225:18: `MeasureTheory.integrable_finset_sum` has been deprecated: Use `MeasureTheory.integrable_finsetSum` instead
+warning: Basis/Asm/Assign16.lean:225:54: `MeasureTheory.integrable_finset_sum` has been deprecated: Use `MeasureTheory.integrable_finsetSum` instead
+warning: Basis/Asm/Assign16.lean:226:14: `MeasureTheory.integrable_finset_sum` has been deprecated: Use `MeasureTheory.integrable_finsetSum` instead
+warning: Basis/Asm/Assign16.lean:226:50: `MeasureTheory.integrable_finset_sum` has been deprecated: Use `MeasureTheory.integrable_finsetSum` instead
+✔ [8799/8805] Built Basis.Asm.Assign17 (28s)
+⚠ [8800/8805] Built Basis.Asm.Assign18 (38s)
+warning: Basis/Asm/Assign18.lean:126:9: `continuous_finset_sum` has been deprecated: Use `continuous_finsetSum` instead
+warning: Basis/Asm/Assign18.lean:126:45: `continuous_finset_sum` has been deprecated: Use `continuous_finsetSum` instead
+warning: Basis/Asm/Assign18.lean:130:22: `continuous_finset_sum` has been deprecated: Use `continuous_finsetSum` instead
+warning: Basis/Asm/Assign18.lean:134:9: `continuous_finset_sum` has been deprecated: Use `continuous_finsetSum` instead
+warning: Basis/Asm/Assign18.lean:134:45: `continuous_finset_sum` has been deprecated: Use `continuous_finsetSum` instead
+warning: Basis/Asm/Assign18.lean:136:11: `continuous_finset_sum` has been deprecated: Use `continuous_finsetSum` instead
+warning: Basis/Asm/Assign18.lean:136:47: `continuous_finset_sum` has been deprecated: Use `continuous_finsetSum` instead
+warning: Basis/Asm/Assign18.lean:137:6: `continuous_finset_sum` has been deprecated: Use `continuous_finsetSum` instead
+warning: Basis/Asm/Assign18.lean:137:42: `continuous_finset_sum` has been deprecated: Use `continuous_finsetSum` instead
+warning: Basis/Asm/Assign18.lean:138:59: `continuous_finset_sum` has been deprecated: Use `continuous_finsetSum` instead
+warning: Basis/Asm/Assign18.lean:139:6: `continuous_finset_sum` has been deprecated: Use `continuous_finsetSum` instead
+warning: Basis/Asm/Assign18.lean:140:10: `continuous_finset_sum` has been deprecated: Use `continuous_finsetSum` instead
+warning: Basis/Asm/Assign18.lean:140:46: `continuous_finset_sum` has been deprecated: Use `continuous_finsetSum` instead
+✔ [8801/8805] Built Basis.Asm.Assign19 (12s)
+✔ [8802/8805] Built Basis.Asm.Assign20 (524s)
+✔ [8803/8805] Built Basis.Asm.Assign (16s)
+✔ [8804/8805] Built Basis.Final (7.9s)
+ℹ [8805/8805] Built Basis.Main (7.7s)
+info: Basis/Main.lean:25:0: 'thin_basis_order_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Basis/Main.lean:26:0: 'finite_basis_order_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (8805 jobs).
+[landrun:warn] 2026/12/28 12:21:08 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+[landrun:warn] 2026/12/28 12:23:40 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+Exporting #[Nat, String, String.mk, Char, Quot, Quot.mk, Quot.lift, Quot.ind, thin_basis_order_two, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce] from Basis.Main
+Running nanoda kernel on solution
+Nanoda kernel accepts the solution
+Running Lean default kernel on solution.
+Lean default kernel accepts the solution
+Your solution is okay!
+Finished with result: success
+Main processes terminated with: code=exited/status=0
+Service runtime: 29min 23.524s
+CPU time consumed: 1h 1min 45.129s
+Memory peak: 256.0K
+Memory swap peak: 0B
+== EXIT 0 at 2026-12-28T12:29:46Z

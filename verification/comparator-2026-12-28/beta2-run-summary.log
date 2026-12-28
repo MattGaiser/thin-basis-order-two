@@ -1,0 +1,13 @@
+beta2-run-comparator-upstream.log: == EXIT 0 at 2026-12-28T13:58:57Z
+/dev/root       145G  143G  2.1G  99% /
+beta2-run-comparator-v4.33.0.log: == EXIT 0 at 2026-12-28T14:26:57Z
+/dev/root       145G  143G  2.2G  99% /
+23c23
+<   limsup (fun X : ℕ => ((((A ∩ Set.Icc 1 X).ncard : ℝ) / Real.sqrt X : ℝ) : EReal)) atTop
+---
+>   limsup (fun X : ℕ => ((((A ∩ Set.Icc 0 X).ncard : ℝ) / Real.sqrt X : ℝ) : EReal)) atTop
+beta2-negctl-comparator-upstream.log: == EXIT 1 at 2026-12-28T14:29:50Z
+/dev/root       145G  143G  2.2G  99% /
+beta2-negctl-comparator-v4.33.0.log: == EXIT 1 at 2026-12-28T14:32:30Z
+/dev/root       145G  143G  2.1G  99% /
+ALLDONE

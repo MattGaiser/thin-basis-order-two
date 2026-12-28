@@ -1,0 +1,132 @@
++ . /home/lts/tb-comparator/env.sh
+++ export TB=/home/lts/tb-comparator
+++ TB=/home/lts/tb-comparator
+++ export T=/home/lts/tb-comparator/tools
+++ T=/home/lts/tb-comparator/tools
+++ export ELAN_HOME=/home/lts/tb-comparator/tools/elan
+++ ELAN_HOME=/home/lts/tb-comparator/tools/elan
+++ export RUSTUP_HOME=/home/lts/tb-comparator/tools/rustup
+++ RUSTUP_HOME=/home/lts/tb-comparator/tools/rustup
+++ export CARGO_HOME=/home/lts/tb-comparator/tools/cargo
+++ CARGO_HOME=/home/lts/tb-comparator/tools/cargo
+++ export GOPATH=/home/lts/tb-comparator/tools/gopath GOCACHE=/home/lts/tb-comparator/tools/gocache GOMODCACHE=/home/lts/tb-comparator/tools/gopath/pkg/mod GOTOOLCHAIN=local
+++ GOPATH=/home/lts/tb-comparator/tools/gopath
+++ GOCACHE=/home/lts/tb-comparator/tools/gocache
+++ GOMODCACHE=/home/lts/tb-comparator/tools/gopath/pkg/mod
+++ GOTOOLCHAIN=local
+++ export XDG_CACHE_HOME=/home/lts/tb-comparator/tools/xdg-cache
+++ XDG_CACHE_HOME=/home/lts/tb-comparator/tools/xdg-cache
+++ export MATHLIB_CACHE_DIR=/home/lts/tb-comparator/tools/mathlib-cache
+++ MATHLIB_CACHE_DIR=/home/lts/tb-comparator/tools/mathlib-cache
+++ export PATH=/home/lts/tb-comparator/tools/bin:/home/lts/tb-comparator/tools/elan/bin:/home/lts/tb-comparator/tools/cargo/bin:/home/lts/tb-comparator/tools/go/bin:/usr/local/bin:/usr/bin:/bin
+++ PATH=/home/lts/tb-comparator/tools/bin:/home/lts/tb-comparator/tools/elan/bin:/home/lts/tb-comparator/tools/cargo/bin:/home/lts/tb-comparator/tools/go/bin:/usr/local/bin:/usr/bin:/bin
++ cd /home/lts/tb-comparator/dl/test-comparator-v4.33.0
++ cp -r /home/lts/tb-comparator/src/comparator/tests/projects/proj_trick /home/lts/tb-comparator/dl/pt433
++ cp lean-toolchain /home/lts/tb-comparator/dl/pt433/
++ printf 'name = "pt"\nversion = "0.1.0"\n[[lean_lib]]\nname = "Solution"\n[[lean_lib]]\nname = "Challenge"\n'
++ cd /home/lts/tb-comparator/dl/pt433
++ COMPARATOR_LANDRUN=/home/lts/tb-comparator/tools/bin/landrun
++ COMPARATOR_LEAN4EXPORT=/home/lts/tb-comparator/tools/bin/lean4export
++ lake env /home/lts/tb-comparator/tools/bin/comparator-v4.33.0 config.json
+info: pt: no previous manifest, creating one from scratch
+info: toolchain not updated; already up-to-date
+Building Challenge
+[landrun:warn] 2026/12/28 11:56:59 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+⚠ [2/3] Built Challenge (2.1s)
+warning: Challenge.lean:15:8: declaration uses `sorry`
+Build completed successfully (3 jobs).
+[landrun:warn] 2026/12/28 11:57:02 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+Exporting #[tgt, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, T] from Challenge
+Building Solution
+[landrun:warn] 2026/12/28 11:57:05 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+✔ [2/3] Built Solution (1.9s)
+Build completed successfully (3 jobs).
+[landrun:warn] 2026/12/28 11:57:08 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+Exporting #[tgt, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, T] from Solution
+Running Lean default kernel on solution.
+Lean default kernel accepts the solution
+Your solution is okay!
++ echo 'proj_trick: v4.33.0 release ACCEPTS (known gap)'
+proj_trick: v4.33.0 release ACCEPTS (known gap)
++ cd /home/lts/tb-comparator/src
++ git clone -q https://github.com/leanprover/comparator comparator-upstream
++ cd comparator-upstream
++ git log -1 '--format=comparator-upstream %H %ci'
+comparator-upstream 865edc14486c3388e9225daa971da8e157488c3e 2026-10-14 08:49:09 +0000
++ cat lean-toolchain
+leanprover/lean4:v4.35.0
++ lake build comparator lean4export
+info: downloading https://releases.lean-lang.org/lean4/v4.35.0/lean-4.35.0-linux.tar.zst
+info: installing /home/lts/tb-comparator/tools/elan/toolchains/leanprover--lean4---v4.35.0
+info: lean4export: materializing new dependency
+info: lean4export: fetching revision '5a9a355dc6c5fd82b69058d433e2ae2e8dfbf8fe' from https://github.com/leanprover/lean4export
+info: lean4export: checking out revision '5a9a355dc6c5fd82b69058d433e2ae2e8dfbf8fe'
+✔ [4/21] Built Comparator.Util (685ms)
+✔ [5/21] Built Comparator.Util:c.o (212ms)
+✔ [6/21] Built Export.Parse (3.2s)
+✔ [7/21] Built Comparator.Axioms (947ms)
+✔ [8/21] Built Comparator.Axioms:c.o (523ms)
+✔ [9/21] Built Export (5.2s)
+✔ [10/21] Built Comparator.Compare (1.2s)
+✔ [11/21] Built Comparator (649ms)
+✔ [12/21] Built Comparator.Compare:c.o (885ms)
+✔ [13/21] Built Comparator:c.o (254ms)
+✔ [14/21] Built Main (2.3s)
+✔ [15/21] Built Main:c.o (401ms)
+✔ [16/21] Built Main (3.4s)
+✔ [17/21] Built Export:c.o (5.1s)
+✔ [18/21] Built Export.Parse:c.o (7.2s)
+✔ [19/21] Built Main:c.o (1.9s)
+✔ [20/21] Built lean4export:exe (1.7s)
+✔ [21/21] Built comparator:exe (1.2s)
+Build completed successfully (21 jobs).
++ git status --short
++ cp .lake/build/bin/comparator /home/lts/tb-comparator/tools/bin/comparator-upstream
++ cp -r /home/lts/tb-comparator/src/comparator-upstream /home/lts/tb-comparator/dl/test-upstream
++ cd /home/lts/tb-comparator/dl/test-upstream
++ COMPARATOR_LANDRUN=/home/lts/tb-comparator/tools/bin/landrun
++ COMPARATOR_LEAN4EXPORT=/home/lts/tb-comparator/src/comparator-upstream/.lake/packages/lean4export/.lake/build/bin/lean4export
++ lean --run runtests.lean
++ echo 'runtests upstream OK'
+runtests upstream OK
++ tail -30 /home/lts/tb-comparator/logs/runtests-comparator-upstream.log
+[landrun:warn] 2026/12/28 11:59:47 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+the_other_nanoda kernel accepts the solution
+Running Lean default kernel on solution.
+Lean default kernel accepts the solution
+Your solution is okay!
+
+# Summary
+
+✓ def_hole: PASSED
+✓ numeric_namespace: PASSED
+✓ simple_mismatch: PASSED
+✓ proj_trick: PASSED
+✓ opaque_value: PASSED
+✓ simple_match: PASSED
+✓ theorem_hole_issue: PASSED
+✓ def_hole_axiom_issue: PASSED
+✓ olean_issue: PASSED
+✓ primitive_issue: PASSED
+✓ def_hole_kind_mismatch: PASSED
+✓ simple_nanoda_mismatch: PASSED
+✓ simple_nanoda: PASSED
+✓ simple_axiom_issue: PASSED
+✓ simple_nanoda_compat: PASSED
+✓ quot_mismatch: PASSED
+✓ def_hole_type_mismatch: PASSED
+✓ simple_kind_mismatch: PASSED
+✓ char_ofnat_issue: PASSED
+✓ simple_multi_nanoda: PASSED
+
+All tests passed!
++ systemd-run '--property=RestrictAddressFamilies=~AF_UNIX' --user --pipe --wait -q python3 -c 'import socket; socket.socket(socket.AF_UNIX)'
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+  File "/usr/lib/python3.12/socket.py", line 233, in __init__
+    _socket.socket.__init__(self, family, type, proto, fileno)
+OSError: [Errno 97] Address family not supported by protocol
++ echo 'AF_UNIX blocked'
+AF_UNIX blocked
++ systemd-run --user --pipe --wait -q python3 -c 'import socket; socket.socket(socket.AF_UNIX); print("control ok")'
+control ok

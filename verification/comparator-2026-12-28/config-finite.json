@@ -1,0 +1,7 @@
+{
+  "challenge_module": "Corollary",
+  "solution_module": "Basis.Main",
+  "theorem_names": ["finite_basis_order_two"],
+  "permitted_axioms": ["propext", "Quot.sound", "Classical.choice"],
+  "enable_nanoda": true
+}

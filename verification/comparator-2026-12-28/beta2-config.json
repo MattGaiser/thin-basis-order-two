@@ -1,0 +1,7 @@
+{
+  "challenge_module": "Beta2Statement",
+  "solution_module": "Basis.Beta2",
+  "theorem_names": ["Basis.beta2_eq", "Basis.beta2_attained"],
+  "permitted_axioms": ["propext", "Quot.sound", "Classical.choice"],
+  "enable_nanoda": true
+}

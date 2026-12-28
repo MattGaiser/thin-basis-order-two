@@ -1,0 +1,154 @@
++ . /home/lts/tb-comparator/env.sh
+++ export TB=/home/lts/tb-comparator
+++ TB=/home/lts/tb-comparator
+++ export T=/home/lts/tb-comparator/tools
+++ T=/home/lts/tb-comparator/tools
+++ export ELAN_HOME=/home/lts/tb-comparator/tools/elan
+++ ELAN_HOME=/home/lts/tb-comparator/tools/elan
+++ export RUSTUP_HOME=/home/lts/tb-comparator/tools/rustup
+++ RUSTUP_HOME=/home/lts/tb-comparator/tools/rustup
+++ export CARGO_HOME=/home/lts/tb-comparator/tools/cargo
+++ CARGO_HOME=/home/lts/tb-comparator/tools/cargo
+++ export GOPATH=/home/lts/tb-comparator/tools/gopath GOCACHE=/home/lts/tb-comparator/tools/gocache GOMODCACHE=/home/lts/tb-comparator/tools/gopath/pkg/mod GOTOOLCHAIN=local
+++ GOPATH=/home/lts/tb-comparator/tools/gopath
+++ GOCACHE=/home/lts/tb-comparator/tools/gocache
+++ GOMODCACHE=/home/lts/tb-comparator/tools/gopath/pkg/mod
+++ GOTOOLCHAIN=local
+++ export XDG_CACHE_HOME=/home/lts/tb-comparator/tools/xdg-cache
+++ XDG_CACHE_HOME=/home/lts/tb-comparator/tools/xdg-cache
+++ export MATHLIB_CACHE_DIR=/home/lts/tb-comparator/tools/mathlib-cache
+++ MATHLIB_CACHE_DIR=/home/lts/tb-comparator/tools/mathlib-cache
+++ export PATH=/home/lts/tb-comparator/tools/bin:/home/lts/tb-comparator/tools/elan/bin:/home/lts/tb-comparator/tools/cargo/bin:/home/lts/tb-comparator/tools/go/bin:/usr/local/bin:/usr/bin:/bin
+++ PATH=/home/lts/tb-comparator/tools/bin:/home/lts/tb-comparator/tools/elan/bin:/home/lts/tb-comparator/tools/cargo/bin:/home/lts/tb-comparator/tools/go/bin:/usr/local/bin:/usr/bin:/bin
++ cd /home/lts/tb-comparator/src/comparator
++ python3 -I /home/lts/tb-comparator/compat.py Main.lean
++ lake build comparator
+✔ [13/15] Built Main (3.5s)
+✔ [14/15] Built Main:c.o (2.1s)
+✔ [15/15] Built comparator:exe (1.6s)
+Build completed successfully (15 jobs).
++ cp .lake/build/bin/comparator /home/lts/tb-comparator/tools/bin/comparator-master
++ git diff
++ cat /home/lts/tb-comparator/logs/comparator-master-compat.patch
+diff --git a/Main.lean b/Main.lean
+index 8560511..c951271 100644
+--- a/Main.lean
++++ b/Main.lean
+@@ -219,7 +219,8 @@ def runBuiltinKernel (solution : Export.ExportedEnv) : M (Option String) := do
+   let quotTargets := [`Quot.mk, `Quot.lift, `Quot.ind]
+   let kernelConstMap := quotTargets.foldl (init := origConstMap) (·.erase ·)
+   try
+-    kernelEnv ← kernelEnv.replay kernelConstMap
++    -- compat: Lean 4.33 has no `Kernel.Environment.replay`; use `Environment.replay` as comparator v4.33.0 does
++    kernelEnv := (← env.replay kernelConstMap).toKernelEnv
+     IO.println "Lean default kernel accepts the solution"
+   catch e =>
+     IO.println "Lean default kernel rejects the solution"
+diff --git a/lake-manifest.json b/lake-manifest.json
+index 1cf3a7d..071aaea 100644
+--- a/lake-manifest.json
++++ b/lake-manifest.json
+@@ -5,10 +5,10 @@
+    "type": "git",
+    "subDir": null,
+    "scope": "leanprover",
+-   "rev": "5a9a355dc6c5fd82b69058d433e2ae2e8dfbf8fe",
++   "rev": "15f6055e299ad5b89345e533cc2192f4cc00f659",
+    "name": "lean4export",
+    "manifestFile": "lake-manifest.json",
+-   "inputRev": "master",
++   "inputRev": "15f6055e299ad5b89345e533cc2192f4cc00f659",
+    "inherited": false,
+    "configFile": "lakefile.toml"}],
+  "name": "Comparator",
+diff --git a/lakefile.toml b/lakefile.toml
+index 8b55152..c2d977a 100644
+--- a/lakefile.toml
++++ b/lakefile.toml
+@@ -12,4 +12,4 @@ root = "Main"
+ [[require]]
+ scope = "leanprover"
+ name = "lean4export"
+-rev = "master"
++rev = "15f6055e299ad5b89345e533cc2192f4cc00f659"
+diff --git a/lean-toolchain b/lean-toolchain
+index a6aff06..a8afa7d 100644
+--- a/lean-toolchain
++++ b/lean-toolchain
+@@ -1 +1 @@
+-leanprover/lean4:v4.35.0
++leanprover/lean4:v4.33.1
++ cd /home/lts/tb-comparator/src
++ git clone -q --branch v4.33.0 https://github.com/leanprover/comparator comparator-v4.33.0
+Note: switching to '3927ad383f208ae977c340a91c48ac9b497d2097'.
+
+You are in 'detached HEAD' state. You can look around, make experimental
+changes and commit them, and you can discard any commits you make in this
+state without impacting any branches by switching back to a branch.
+
+If you want to create a new branch to retain commits you create, you may
+do so (now or later) by using -c with the switch command. Example:
+
+  git switch -c <new-branch-name>
+
+Or undo this operation with:
+
+  git switch -
+
+Turn off this advice by setting config variable advice.detachedHead to false
+
++ cd comparator-v4.33.0
++ git log -1 '--format=comparator-release %H %ci'
+comparator-release 3927ad383f208ae977c340a91c48ac9b497d2097 2026-08-10 08:47:41 +0200
++ echo leanprover/lean4:v4.33.1
++ lake build comparator
+info: lean4export: cloning https://github.com/leanprover/lean4export
+info: lean4export: checking out revision '15f6055e299ad5b89345e533cc2192f4cc00f659'
+✔ [4/16] Built Comparator.Util (651ms)
+✔ [5/16] Built Comparator.Util:c.o (343ms)
+✔ [6/16] Built Export.Parse (3.5s)
+✔ [7/16] Built Comparator.Axioms (1.1s)
+✔ [8/16] Built Comparator.Axioms:c.o (937ms)
+✔ [9/16] Built Comparator.Compare (1.2s)
+✔ [10/16] Built Comparator (790ms)
+✔ [11/16] Built Comparator.Compare:c.o (1.0s)
+✔ [12/16] Built Comparator:c.o (131ms)
+✔ [13/16] Built Main (3.2s)
+✔ [14/16] Built Main:c.o (1.4s)
+✔ [15/16] Built Export.Parse:c.o (8.4s)
+✔ [16/16] Built comparator:exe (1.8s)
+Build completed successfully (16 jobs).
++ cp .lake/build/bin/comparator /home/lts/tb-comparator/tools/bin/comparator-v4.33.0
++ git status --short
+ M lean-toolchain
++ mkdir -p /home/lts/tb-comparator/sbtest/ro /home/lts/tb-comparator/sbtest/rw
++ landrun --best-effort --ro / --rw /dev -ldd -add-exec -- /usr/bin/touch /home/lts/tb-comparator/sbtest/ro/x
+[landrun:warn] 2026/12/28 11:50:39 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+/usr/bin/touch: cannot touch '/home/lts/tb-comparator/sbtest/ro/x': Permission denied
++ echo sandbox-blocks-write-ok
+sandbox-blocks-write-ok
++ landrun --best-effort --ro / --rw /dev --rwx /home/lts/tb-comparator/sbtest/rw -ldd -add-exec -- /usr/bin/touch /home/lts/tb-comparator/sbtest/rw/y
+[landrun:warn] 2026/12/28 11:50:39 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
++ echo sandbox-allows-rw-ok
+sandbox-allows-rw-ok
++ landrun --best-effort --ro / --rw /dev -ldd -add-exec -- /usr/bin/curl -sS -m 10 https://github.com -o /dev/null
+[landrun:warn] 2026/12/28 11:50:39 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+curl: (7) Failed to connect to github.com port 443 after 4 ms: Couldn't connect to server
++ echo sandbox-blocks-net-ok
+sandbox-blocks-net-ok
++ for d in comparator-v4.33.0 comparator
++ cp -r /home/lts/tb-comparator/src/comparator-v4.33.0 /home/lts/tb-comparator/dl/test-comparator-v4.33.0
++ cd /home/lts/tb-comparator/dl/test-comparator-v4.33.0
++ COMPARATOR_LANDRUN=/home/lts/tb-comparator/tools/bin/landrun
++ COMPARATOR_LEAN4EXPORT=/home/lts/tb-comparator/tools/bin/lean4export
++ lean --run runtests.lean
++ echo 'runtests comparator-v4.33.0 OK'
+runtests comparator-v4.33.0 OK
++ for d in comparator-v4.33.0 comparator
++ cp -r /home/lts/tb-comparator/src/comparator /home/lts/tb-comparator/dl/test-comparator
++ cd /home/lts/tb-comparator/dl/test-comparator
++ COMPARATOR_LANDRUN=/home/lts/tb-comparator/tools/bin/landrun
++ COMPARATOR_LEAN4EXPORT=/home/lts/tb-comparator/tools/bin/lean4export
++ lean --run runtests.lean
++ echo 'runtests comparator FAILED'
+runtests comparator FAILED

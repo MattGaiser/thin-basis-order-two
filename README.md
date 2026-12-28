@@ -12,6 +12,25 @@ Paper (preprint): https://doi.org/10.5281/zenodo.25714179
 > By the lower bound attributed to Stöhr in Nathanson's *Cassels Bases*, every basis of order two has limsup A(X)/√X ≥ √(8/π), so this constant is optimal,
 > and the basis attains it as a limit.
 
+Since v1.1 the whole identity is formalized: Lean proves Stöhr's lower bound and
+**β₂ = √(8/π)**, Nathanson's constant from *Cassels Bases* (Open Problem 1, h = 2),
+with the infimum attained (`Basis/Stohr.lean`, `Basis/Beta2.lean`).
+
+```lean
+def IsBasisOrderTwo (A : Set ℕ) : Prop := ∀ n : ℕ, ∃ a ∈ A, ∃ b ∈ A, a + b = n
+def limsupRatio (A : Set ℕ) : EReal :=
+  limsup (fun X : ℕ =>
+    ((((A ∩ Set.Icc 1 X).ncard : ℝ) / Real.sqrt X : ℝ) : EReal)) atTop
+def beta2 : EReal := ⨅ (A : Set ℕ) (_ : IsBasisOrderTwo A), limsupRatio A
+
+theorem beta2_eq : beta2 = ((Real.sqrt (8 / Real.pi) : ℝ) : EReal)
+theorem beta2_attained :
+    ∃ A : Set ℕ, IsBasisOrderTwo A ∧ limsupRatio A = beta2
+```
+
+The reference statement is `reference/Beta2Statement.lean`; `CheckBeta2.lean`
+restates it and prints the axioms.
+
 The type in `Basis/Main.lean` matches `reference/Statement.lean`.
 
 ```lean
@@ -58,6 +77,10 @@ The expected axiom lists are shown below.
 'finite_basis_order_two' depends on axioms: [propext, Classical.choice, Quot.sound]
 ```
 
+For v1.1, `lake env lean CheckBeta2.lean` prints the same three axioms for
+`stohr_frequently`, `stohr_limsup`, `stohr_le_of_bound`, `beta2_eq`,
+`beta2_attained`, `limsupRatio_eq_real` and `beta2_eq_real`.
+
 These are Lean's three standard axioms. Neither list contains `sorryAx` or
 a custom axiom. The two examples in `Check.lean` restate the reviewed types
 and close them with the proved theorems.
@@ -76,6 +99,19 @@ do
   lake env leanchecker "$module" || exit 1
 done
 ```
+
+## Comparator
+
+On 28 December 2026 `thin_basis_order_two`, `finite_basis_order_two`,
+`beta2_eq` and `beta2_attained` passed Lean FRO's
+[comparator](https://github.com/leanprover/comparator) against the files in
+`reference/`, in its sandbox, with both the builtin Lean kernel and the
+independent [nanoda](https://github.com/ammkrn/nanoda_lib) kernel, under the
+comparator release for Lean 4.33 and under upstream comparator (`865edc1`,
+Lean 4.35.0). For β₂ the three definitions were compared in full, and a
+tampered reference (counting from 0) was rejected as a negative control.
+Configs, logs, versions and scripts are in `verification/comparator-2026-12-28/`.
+The VM kernel could not restrict UDP inside landrun (Landlock ABI v8).
 
 ## Layout
 
@@ -103,8 +139,9 @@ statement is proved as `Basis.arithCover` in `Basis/Arith/Main.lean`.
 Completing the positive asymptotic basis by adjoining zero and a finite initial
 interval preserves its counting asymptotic. Together with the classical lower
 bound, this gives β₂ = √(8/π) in Nathanson's Open Problem 1. Inverting the
-limit gives the maximum π/8 in Open Problem 4 for order two. These deductions
-and the general lower bound are outside the two Lean declarations.
+limit gives the maximum π/8 in Open Problem 4 for order two. Since v1.1 the
+lower bound and the identity for β₂ are formalized; the Open Problem 4
+deduction is not.
 
 The paper claims no advance on α₂, the liminf constant, and gives no result
 for higher orders or for an error of order O(n) in the quadratic enumeration

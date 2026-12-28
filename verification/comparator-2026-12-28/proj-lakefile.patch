@@ -1,0 +1,15 @@
+diff --git a/lakefile.lean b/lakefile.lean
+index 068aede..70225c2 100644
+--- a/lakefile.lean
++++ b/lakefile.lean
+@@ -13,3 +13,10 @@ imports (100 modules in total). -/
+ lean_lib Basis where
+   roots := #[`Basis.Main]
+   globs := #[.submodules `Basis]
++
++-- Added locally for comparator: expose the unmodified trusted statement files as modules.
++lean_lib Statement where
++  srcDir := "reference"
++
++lean_lib Corollary where
++  srcDir := "reference"

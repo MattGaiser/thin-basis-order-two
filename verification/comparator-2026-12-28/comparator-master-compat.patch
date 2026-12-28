@@ -1,0 +1,48 @@
+diff --git a/Main.lean b/Main.lean
+index 8560511..c951271 100644
+--- a/Main.lean
++++ b/Main.lean
+@@ -219,7 +219,8 @@ def runBuiltinKernel (solution : Export.ExportedEnv) : M (Option String) := do
+   let quotTargets := [`Quot.mk, `Quot.lift, `Quot.ind]
+   let kernelConstMap := quotTargets.foldl (init := origConstMap) (·.erase ·)
+   try
+-    kernelEnv ← kernelEnv.replay kernelConstMap
++    -- compat: Lean 4.33 has no `Kernel.Environment.replay`; use `Environment.replay` as comparator v4.33.0 does
++    kernelEnv := (← env.replay kernelConstMap).toKernelEnv
+     IO.println "Lean default kernel accepts the solution"
+   catch e =>
+     IO.println "Lean default kernel rejects the solution"
+diff --git a/lake-manifest.json b/lake-manifest.json
+index 1cf3a7d..071aaea 100644
+--- a/lake-manifest.json
++++ b/lake-manifest.json
+@@ -5,10 +5,10 @@
+    "type": "git",
+    "subDir": null,
+    "scope": "leanprover",
+-   "rev": "5a9a355dc6c5fd82b69058d433e2ae2e8dfbf8fe",
++   "rev": "15f6055e299ad5b89345e533cc2192f4cc00f659",
+    "name": "lean4export",
+    "manifestFile": "lake-manifest.json",
+-   "inputRev": "master",
++   "inputRev": "15f6055e299ad5b89345e533cc2192f4cc00f659",
+    "inherited": false,
+    "configFile": "lakefile.toml"}],
+  "name": "Comparator",
+diff --git a/lakefile.toml b/lakefile.toml
+index 8b55152..c2d977a 100644
+--- a/lakefile.toml
++++ b/lakefile.toml
+@@ -12,4 +12,4 @@ root = "Main"
+ [[require]]
+ scope = "leanprover"
+ name = "lean4export"
+-rev = "master"
++rev = "15f6055e299ad5b89345e533cc2192f4cc00f659"
+diff --git a/lean-toolchain b/lean-toolchain
+index a6aff06..a8afa7d 100644
+--- a/lean-toolchain
++++ b/lean-toolchain
+@@ -1 +1 @@
+-leanprover/lean4:v4.35.0
++leanprover/lean4:v4.33.1

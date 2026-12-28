@@ -1,0 +1,561 @@
+runtests.lean:89:68: warning: Variable name `testsDir` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _testsDir
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+# Running tests
+
+
+## Running test: def_hole
+
+info: comparatortest: no previous manifest, creating one from scratch
+info: toolchain not updated; already up-to-date
+Building Challenge
+[landrun:warn] 2026/12/28 11:52:01 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+⚠ [2/3] Built Challenge (520ms)
+warning: Challenge.lean:1:4: declaration uses `sorry`
+warning: Challenge.lean:3:8: declaration uses `sorry`
+Build completed successfully (3 jobs).
+[landrun:warn] 2026/12/28 11:52:02 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, foo, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam, n] from Challenge
+Building Solution
+[landrun:warn] 2026/12/28 11:52:03 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+✔ [2/3] Built Solution (495ms)
+Build completed successfully (3 jobs).
+[landrun:warn] 2026/12/28 11:52:04 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, foo, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam, n] from Solution
+Running Lean default kernel on solution.
+Lean default kernel accepts the solution
+Your solution is okay!
+
+## Running test: numeric_namespace
+
+info: comparatortest: no previous manifest, creating one from scratch
+info: toolchain not updated; already up-to-date
+Building Challenge.«12.34».«5»
+[landrun:warn] 2026/12/28 11:52:06 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+⚠ [2/2] Built Challenge.«12.34».«5» (534ms)
+warning: Challenge/12.34/5.lean:2:8: declaration uses `sorry`
+Build completed successfully (2 jobs).
+[landrun:warn] 2026/12/28 11:52:07 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, «123».foo, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from Challenge.«12.34».«5»
+Building Solution
+[landrun:warn] 2026/12/28 11:52:08 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+✔ [2/3] Built Solution (509ms)
+Build completed successfully (3 jobs).
+[landrun:warn] 2026/12/28 11:52:09 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, «123».foo, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from Solution
+Running Lean default kernel on solution.
+Lean default kernel accepts the solution
+Your solution is okay!
+
+## Running test: simple_mismatch
+
+info: comparatortest: no previous manifest, creating one from scratch
+info: toolchain not updated; already up-to-date
+Building Challenge
+[landrun:warn] 2026/12/28 11:52:11 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+⚠ [2/3] Built Challenge (421ms)
+warning: Challenge.lean:1:8: declaration uses `sorry`
+Build completed successfully (3 jobs).
+[landrun:warn] 2026/12/28 11:52:12 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, comm, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from Challenge
+Building Solution
+[landrun:warn] 2026/12/28 11:52:13 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+✔ [2/3] Built Solution (466ms)
+Build completed successfully (3 jobs).
+[landrun:warn] 2026/12/28 11:52:14 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, comm, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from Solution
+uncaught exception: Challenge and solution constant kind don't match: 'comm'
+
+## Running test: proj_trick
+
+info: comparatortest: no previous manifest, creating one from scratch
+info: toolchain not updated; already up-to-date
+Building Challenge
+[landrun:warn] 2026/12/28 11:52:16 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+⚠ [2/3] Built Challenge (2.3s)
+warning: Challenge.lean:15:8: declaration uses `sorry`
+Build completed successfully (3 jobs).
+[landrun:warn] 2026/12/28 11:52:19 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+Exporting #[tgt, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam, T] from Challenge
+Building Solution
+[landrun:warn] 2026/12/28 11:52:21 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+✔ [2/3] Built Solution (1.8s)
+Build completed successfully (3 jobs).
+[landrun:warn] 2026/12/28 11:52:23 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+Exporting #[tgt, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam, T] from Solution
+Running Lean default kernel on solution.
+Lean default kernel accepts the solution
+Your solution is okay!
+
+## Running test: opaque_value
+
+info: comparatortest: no previous manifest, creating one from scratch
+info: toolchain not updated; already up-to-date
+Building Challenge
+[landrun:warn] 2026/12/28 11:52:27 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+⚠ [2/3] Built Challenge (701ms)
+warning: Challenge.lean:1:8: declaration uses `sorry`
+Build completed successfully (3 jobs).
+[landrun:warn] 2026/12/28 11:52:28 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, boom, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from Challenge
+Building Solution
+[landrun:warn] 2026/12/28 11:52:30 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+✔ [2/3] Built Solution (757ms)
+Build completed successfully (3 jobs).
+[landrun:warn] 2026/12/28 11:52:31 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, boom, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from Solution
+uncaught exception: Illegal axiom detected: 'f'
+
+## Running test: simple_match
+
+info: comparatortest: no previous manifest, creating one from scratch
+info: toolchain not updated; already up-to-date
+Building Challenge
+[landrun:warn] 2026/12/28 11:52:34 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+⚠ [2/3] Built Challenge (555ms)
+warning: Challenge.lean:1:8: declaration uses `sorry`
+Build completed successfully (3 jobs).
+[landrun:warn] 2026/12/28 11:52:34 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, comm, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from Challenge
+Building Solution
+[landrun:warn] 2026/12/28 11:52:36 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+✔ [2/3] Built Solution (454ms)
+Build completed successfully (3 jobs).
+[landrun:warn] 2026/12/28 11:52:37 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, comm, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from Solution
+Running Lean default kernel on solution.
+Lean default kernel accepts the solution
+Your solution is okay!
+
+## Running test: theorem_hole_issue
+
+info: comparatortest: no previous manifest, creating one from scratch
+info: toolchain not updated; already up-to-date
+Building Challenge
+[landrun:warn] 2026/12/28 11:52:39 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+⚠ [2/3] Built Challenge (458ms)
+warning: Challenge.lean:1:8: declaration uses `sorry`
+warning: Challenge.lean:7:8: declaration uses `sorry`
+Build completed successfully (3 jobs).
+[landrun:warn] 2026/12/28 11:52:39 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, hex, hw, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from Challenge
+Building Solution
+[landrun:warn] 2026/12/28 11:52:41 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+✔ [2/3] Built Solution (386ms)
+Build completed successfully (3 jobs).
+[landrun:warn] 2026/12/28 11:52:41 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, hex, hw, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from Solution
+Running Lean default kernel on solution.
+Lean default kernel accepts the solution
+Your solution is okay!
+
+## Running test: def_hole_axiom_issue
+
+info: comparatortest: no previous manifest, creating one from scratch
+info: toolchain not updated; already up-to-date
+Building Challenge
+[landrun:warn] 2026/12/28 11:52:43 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+⚠ [2/3] Built Challenge (471ms)
+warning: Challenge.lean:1:4: declaration uses `sorry`
+warning: Challenge.lean:3:8: declaration uses `sorry`
+Build completed successfully (3 jobs).
+[landrun:warn] 2026/12/28 11:52:44 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, foo, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam, n] from Challenge
+Building Solution
+[landrun:warn] 2026/12/28 11:52:46 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+⚠ [2/3] Built Solution (523ms)
+warning: Solution.lean:7:18: declaration uses `sorry`
+Build completed successfully (3 jobs).
+[landrun:warn] 2026/12/28 11:52:47 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, foo, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam, n] from Solution
+uncaught exception: Illegal axiom detected: 'sorryAx'
+
+## Running test: olean_issue
+
+info: comparatortest: no previous manifest, creating one from scratch
+info: toolchain not updated; already up-to-date
+Building Challenge
+[landrun:warn] 2026/12/28 11:52:48 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+⚠ [2/3] Built Challenge (451ms)
+warning: Challenge.lean:1:8: declaration uses `sorry`
+Build completed successfully (3 jobs).
+[landrun:warn] 2026/12/28 11:52:49 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, boom, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from Challenge
+Building Solution
+[landrun:warn] 2026/12/28 11:52:50 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+✔ [2/3] Built Solution (1.0s)
+Build completed successfully (3 jobs).
+[landrun:warn] 2026/12/28 11:52:53 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, boom, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from Solution
+Running Lean default kernel on solution.
+Lean default kernel rejects the solution
+uncaught exception: while replaying declaration 'boom':
+(kernel) application type mismatch
+  @id
+    (@Eq Bool
+      (Decidable.decide (Not (@LE.le Nat instLENat badNat 9223372036854775807))
+        (instDecidableNot (@LE.le Nat instLENat badNat 9223372036854775807) (Nat.decLe badNat 9223372036854775807)))
+      Bool.true)
+    (@Eq.refl Bool Bool.true)
+argument has type
+  @Eq Bool Bool.true Bool.true
+but function has type
+  @Eq Bool
+      (Decidable.decide (Not (@LE.le Nat instLENat badNat 9223372036854775807))
+        (instDecidableNot (@LE.le Nat instLENat badNat 9223372036854775807) (Nat.decLe badNat 9223372036854775807)))
+      Bool.true →
+    @Eq Bool
+      (Decidable.decide (Not (@LE.le Nat instLENat badNat 9223372036854775807))
+        (instDecidableNot (@LE.le Nat instLENat badNat 9223372036854775807) (Nat.decLe badNat 9223372036854775807)))
+      Bool.true
+
+## Running test: primitive_issue
+
+info: comparatortest: no previous manifest, creating one from scratch
+info: toolchain not updated; already up-to-date
+Building Challenge
+[landrun:warn] 2026/12/28 11:52:57 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+⚠ [2/3] Built Challenge (1.1s)
+warning: Challenge.lean:1:8: declaration uses `sorry`
+Build completed successfully (3 jobs).
+[landrun:warn] 2026/12/28 11:52:58 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, boom, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from Challenge
+Building Solution
+[landrun:warn] 2026/12/28 11:53:01 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+✔ [2/3] Built Solution (140ms)
+Build completed successfully (3 jobs).
+[landrun:warn] 2026/12/28 11:53:01 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+PANIC at dumpConstant Export:237:48: Constant String.mk not found in environment.
+backtrace:
+/home/lts/tb-comparator/tools/bin/lean4export(+0x9767495) [0x61251420e495]
+/home/lts/tb-comparator/tools/bin/lean4export(+0x975eaf7) [0x612514205af7]
+/home/lts/tb-comparator/tools/bin/lean4export(lean_panic_fn_borrowed+0x2b) [0x612514205bdb]
+/home/lts/tb-comparator/tools/bin/lean4export(panic spec at dumpConstant (lean4export)+0x2ae) [0x61250de4962e]
+/home/lts/tb-comparator/tools/bin/lean4export(List.forIn'.loop [arity↓] spec at main (lean4export)+0x2a1) [0x61250de3b2e1]
+/home/lts/tb-comparator/tools/bin/lean4export(main [λ] (lean4export)+0x167) [0x61250de3b807]
+/home/lts/tb-comparator/tools/bin/lean4export(main [boxed, λ] (lean4export)+0x13) [0x61250de3baa3]
+/home/lts/tb-comparator/tools/bin/lean4export(<apply/3>+0x970) [0x612514215bb0]
+/home/lts/tb-comparator/tools/bin/lean4export(M.run [arity↓] (lean4export)+0x30) [0x61250de3d920]
+/home/lts/tb-comparator/tools/bin/lean4export(+0x9716257) [0x6125141bd257]
+/home/lts/tb-comparator/tools/bin/lean4export(+0x9716725) [0x6125141bd725]
+/lib/x86_64-linux-gnu/libc.so.6(+0x9c8a4) [0x7d329bc9c8a4]
+/lib/x86_64-linux-gnu/libc.so.6(+0x129b0c) [0x7d329bd29b0c]
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, boom, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from Solution
+uncaught exception: Child exited with 134
+
+## Running test: def_hole_kind_mismatch
+
+info: comparatortest: no previous manifest, creating one from scratch
+info: toolchain not updated; already up-to-date
+Building Challenge
+[landrun:warn] 2026/12/28 11:53:03 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+⚠ [2/3] Built Challenge (506ms)
+warning: Challenge.lean:1:4: declaration uses `sorry`
+warning: Challenge.lean:3:8: declaration uses `sorry`
+Build completed successfully (3 jobs).
+[landrun:warn] 2026/12/28 11:53:03 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, foo, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam, n] from Challenge
+Building Solution
+[landrun:warn] 2026/12/28 11:53:05 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+⚠ [2/3] Built Solution (548ms)
+warning: Solution.lean:5:8: declaration uses `sorry`
+Build completed successfully (3 jobs).
+[landrun:warn] 2026/12/28 11:53:06 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, foo, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam, n] from Solution
+uncaught exception: Solution constant is not a definition: 'n'
+
+## Running test: simple_nanoda_mismatch
+
+info: comparatortest: no previous manifest, creating one from scratch
+info: toolchain not updated; already up-to-date
+Building Challenge
+[landrun:warn] 2026/12/28 11:53:08 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+⚠ [2/3] Built Challenge (557ms)
+warning: Challenge.lean:1:8: declaration uses `sorry`
+Build completed successfully (3 jobs).
+[landrun:warn] 2026/12/28 11:53:09 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, comm, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from Challenge
+Building Solution
+[landrun:warn] 2026/12/28 11:53:10 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+✔ [2/3] Built Solution (623ms)
+Build completed successfully (3 jobs).
+[landrun:warn] 2026/12/28 11:53:11 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, comm, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from Solution
+uncaught exception: Challenge and solution constant kind don't match: 'comm'
+
+## Running test: simple_nanoda
+
+info: comparatortest: no previous manifest, creating one from scratch
+info: toolchain not updated; already up-to-date
+Building Challenge
+[landrun:warn] 2026/12/28 11:53:13 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+⚠ [2/3] Built Challenge (563ms)
+warning: Challenge.lean:1:8: declaration uses `sorry`
+Build completed successfully (3 jobs).
+[landrun:warn] 2026/12/28 11:53:14 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, comm, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from Challenge
+Building Solution
+[landrun:warn] 2026/12/28 11:53:15 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+✔ [2/3] Built Solution (690ms)
+Build completed successfully (3 jobs).
+[landrun:warn] 2026/12/28 11:53:16 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, comm, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from Solution
+Running nanoda kernel on solution
+[landrun:warn] 2026/12/28 11:53:18 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+nanoda kernel accepts the solution
+Running Lean default kernel on solution.
+Lean default kernel accepts the solution
+Your solution is okay!
+
+## Running test: simple_axiom_issue
+
+info: comparatortest: no previous manifest, creating one from scratch
+info: toolchain not updated; already up-to-date
+Building Challenge
+[landrun:warn] 2026/12/28 11:53:19 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+⚠ [2/3] Built Challenge (616ms)
+warning: Challenge.lean:1:8: declaration uses `sorry`
+Build completed successfully (3 jobs).
+[landrun:warn] 2026/12/28 11:53:20 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, comm, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from Challenge
+Building Solution
+[landrun:warn] 2026/12/28 11:53:22 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+✔ [2/3] Built Solution (624ms)
+Build completed successfully (3 jobs).
+[landrun:warn] 2026/12/28 11:53:23 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, comm, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from Solution
+uncaught exception: Illegal axiom detected: 'helper'
+
+## Running test: simple_nanoda_compat
+
+info: comparatortest: no previous manifest, creating one from scratch
+info: toolchain not updated; already up-to-date
+Building Challenge
+[landrun:warn] 2026/12/28 11:53:25 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+⚠ [2/3] Built Challenge (586ms)
+warning: Challenge.lean:1:8: declaration uses `sorry`
+Build completed successfully (3 jobs).
+[landrun:warn] 2026/12/28 11:53:26 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, comm, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from Challenge
+Building Solution
+[landrun:warn] 2026/12/28 11:53:27 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+✔ [2/3] Built Solution (580ms)
+Build completed successfully (3 jobs).
+[landrun:warn] 2026/12/28 11:53:28 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, comm, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from Solution
+Running nanoda kernel on solution
+[landrun:warn] 2026/12/28 11:53:30 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+nanoda kernel accepts the solution
+Running Lean default kernel on solution.
+Lean default kernel accepts the solution
+Your solution is okay!
+
+## Running test: quot_mismatch
+
+info: comparatortest: no previous manifest, creating one from scratch
+info: toolchain not updated; already up-to-date
+Building Challenge
+[landrun:warn] 2026/12/28 11:53:31 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+⚠ [2/3] Built Challenge (256ms)
+warning: Challenge.lean:7:0: Definition `Nat.add` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+warning: Challenge.lean:8:0: Definition `Nat.sub` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+warning: Challenge.lean:9:0: Definition `Nat.mul` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+warning: Challenge.lean:10:0: Definition `Nat.pow` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+warning: Challenge.lean:11:0: Definition `Nat.gcd` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+warning: Challenge.lean:12:0: Definition `Nat.div` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+warning: Challenge.lean:13:0: Definition `Nat.mod` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+warning: Challenge.lean:14:0: Definition `Nat.beq` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+warning: Challenge.lean:15:0: Definition `Nat.ble` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+warning: Challenge.lean:16:0: Definition `Nat.land` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+warning: Challenge.lean:17:0: Definition `Nat.lor` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+warning: Challenge.lean:18:0: Definition `Nat.xor` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+warning: Challenge.lean:19:0: Definition `Nat.shiftLeft` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+warning: Challenge.lean:20:0: Definition `Nat.shiftRight` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+warning: Challenge.lean:21:0: Definition `String.ofList` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+warning: Challenge.lean:22:0: Definition `Char.ofNat` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+warning: Challenge.lean:23:0: Definition `List` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+warning: Challenge.lean:24:0: Definition `eagerReduce` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+Build completed successfully (3 jobs).
+[landrun:warn] 2026/12/28 11:53:31 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+PANIC at dumpConstant Export:237:48: Constant Nat not found in environment.
+backtrace:
+/home/lts/tb-comparator/tools/bin/lean4export(+0x9767495) [0x5f991261a495]
+/home/lts/tb-comparator/tools/bin/lean4export(+0x975eaf7) [0x5f9912611af7]
+/home/lts/tb-comparator/tools/bin/lean4export(lean_panic_fn_borrowed+0x2b) [0x5f9912611bdb]
+/home/lts/tb-comparator/tools/bin/lean4export(panic spec at dumpConstant (lean4export)+0x2ae) [0x5f990c25562e]
+/home/lts/tb-comparator/tools/bin/lean4export(List.forIn'.loop [arity↓] spec at main (lean4export)+0x2a1) [0x5f990c2472e1]
+/home/lts/tb-comparator/tools/bin/lean4export(main [λ] (lean4export)+0x167) [0x5f990c247807]
+/home/lts/tb-comparator/tools/bin/lean4export(main [boxed, λ] (lean4export)+0x13) [0x5f990c247aa3]
+/home/lts/tb-comparator/tools/bin/lean4export(<apply/3>+0x970) [0x5f9912621bb0]
+/home/lts/tb-comparator/tools/bin/lean4export(M.run [arity↓] (lean4export)+0x30) [0x5f990c249920]
+/home/lts/tb-comparator/tools/bin/lean4export(+0x9716257) [0x5f99125c9257]
+/home/lts/tb-comparator/tools/bin/lean4export(+0x9716725) [0x5f99125c9725]
+/lib/x86_64-linux-gnu/libc.so.6(+0x9c8a4) [0x70196f89c8a4]
+/lib/x86_64-linux-gnu/libc.so.6(+0x129b0c) [0x70196f929b0c]
+Exporting #[Quot.lift, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from Challenge
+uncaught exception: Child exited with 134
+
+## Running test: def_hole_type_mismatch
+
+info: comparatortest: no previous manifest, creating one from scratch
+info: toolchain not updated; already up-to-date
+Building Challenge
+[landrun:warn] 2026/12/28 11:53:33 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+⚠ [2/3] Built Challenge (537ms)
+warning: Challenge.lean:1:4: declaration uses `sorry`
+warning: Challenge.lean:3:8: declaration uses `sorry`
+Build completed successfully (3 jobs).
+[landrun:warn] 2026/12/28 11:53:34 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, foo, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam, n] from Challenge
+Building Solution
+[landrun:warn] 2026/12/28 11:53:35 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+⚠ [2/3] Built Solution (547ms)
+warning: Solution.lean:5:8: declaration uses `sorry`
+Build completed successfully (3 jobs).
+[landrun:warn] 2026/12/28 11:53:36 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, foo, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam, n] from Solution
+uncaught exception: Const does not match between challenge and target 'n'
+
+## Running test: simple_kind_mismatch
+
+info: comparatortest: no previous manifest, creating one from scratch
+info: toolchain not updated; already up-to-date
+Building Challenge
+[landrun:warn] 2026/12/28 11:53:38 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+⚠ [2/3] Built Challenge (585ms)
+warning: Challenge.lean:1:8: declaration uses `sorry`
+Build completed successfully (3 jobs).
+[landrun:warn] 2026/12/28 11:53:39 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, comm, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from Challenge
+Building Solution
+[landrun:warn] 2026/12/28 11:53:41 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+✔ [2/3] Built Solution (582ms)
+Build completed successfully (3 jobs).
+[landrun:warn] 2026/12/28 11:53:42 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, comm, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from Solution
+uncaught exception: Illegal axiom detected: 'helper'
+
+## Running test: char_ofnat_issue
+
+info: comparatortest: no previous manifest, creating one from scratch
+info: toolchain not updated; already up-to-date
+Building Challenge
+[landrun:warn] 2026/12/28 11:53:44 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+⚠ [2/3] Built Challenge (545ms)
+warning: Challenge.lean:1:8: declaration uses `sorry`
+Build completed successfully (3 jobs).
+[landrun:warn] 2026/12/28 11:53:45 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, boom, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from Challenge
+Building Solution
+[landrun:warn] 2026/12/28 11:53:46 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+✔ [2/3] Built Solution (276ms)
+Build completed successfully (3 jobs).
+[landrun:warn] 2026/12/28 11:53:47 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+PANIC at dumpConstant Export:237:48: Constant Quot not found in environment.
+backtrace:
+/home/lts/tb-comparator/tools/bin/lean4export(+0x9767495) [0x5bba7a90c495]
+/home/lts/tb-comparator/tools/bin/lean4export(+0x975eaf7) [0x5bba7a903af7]
+/home/lts/tb-comparator/tools/bin/lean4export(lean_panic_fn_borrowed+0x2b) [0x5bba7a903bdb]
+/home/lts/tb-comparator/tools/bin/lean4export(panic spec at dumpConstant (lean4export)+0x2ae) [0x5bba7454762e]
+/home/lts/tb-comparator/tools/bin/lean4export(List.forIn'.loop [arity↓] spec at main (lean4export)+0x2a1) [0x5bba745392e1]
+/home/lts/tb-comparator/tools/bin/lean4export(main [λ] (lean4export)+0x167) [0x5bba74539807]
+/home/lts/tb-comparator/tools/bin/lean4export(main [boxed, λ] (lean4export)+0x13) [0x5bba74539aa3]
+/home/lts/tb-comparator/tools/bin/lean4export(<apply/3>+0x970) [0x5bba7a913bb0]
+/home/lts/tb-comparator/tools/bin/lean4export(M.run [arity↓] (lean4export)+0x30) [0x5bba7453b920]
+/home/lts/tb-comparator/tools/bin/lean4export(+0x9716257) [0x5bba7a8bb257]
+/home/lts/tb-comparator/tools/bin/lean4export(+0x9716725) [0x5bba7a8bb725]
+/lib/x86_64-linux-gnu/libc.so.6(+0x9c8a4) [0x7399fc29c8a4]
+/lib/x86_64-linux-gnu/libc.so.6(+0x129b0c) [0x7399fc329b0c]
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, boom, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from Solution
+uncaught exception: Child exited with 134
+
+## Running test: simple_multi_nanoda
+
+info: comparatortest: no previous manifest, creating one from scratch
+info: toolchain not updated; already up-to-date
+Building Challenge
+[landrun:warn] 2026/12/28 11:53:48 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+⚠ [2/3] Built Challenge (567ms)
+warning: Challenge.lean:1:8: declaration uses `sorry`
+Build completed successfully (3 jobs).
+[landrun:warn] 2026/12/28 11:53:49 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, comm, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from Challenge
+Building Solution
+[landrun:warn] 2026/12/28 11:53:51 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+✔ [2/3] Built Solution (732ms)
+Build completed successfully (3 jobs).
+[landrun:warn] 2026/12/28 11:53:52 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, comm, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from Solution
+Running nanoda kernel on solution
+[landrun:warn] 2026/12/28 11:53:54 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+nanoda kernel accepts the solution
+Running the_other_nanoda kernel on solution
+[landrun:warn] 2026/12/28 11:53:54 kernel supports Landlock ABI v8, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+the_other_nanoda kernel accepts the solution
+Running Lean default kernel on solution.
+Lean default kernel accepts the solution
+Your solution is okay!
+
+# Summary
+
+✓ def_hole: PASSED
+✓ numeric_namespace: PASSED
+✓ simple_mismatch: PASSED
+✗ proj_trick: FAILED (expected exit code 1, got 0)
+✓ opaque_value: PASSED
+✓ simple_match: PASSED
+✓ theorem_hole_issue: PASSED
+✓ def_hole_axiom_issue: PASSED
+✓ olean_issue: PASSED
+✓ primitive_issue: PASSED
+✓ def_hole_kind_mismatch: PASSED
+✓ simple_nanoda_mismatch: PASSED
+✓ simple_nanoda: PASSED
+✓ simple_axiom_issue: PASSED
+✓ simple_nanoda_compat: PASSED
+✓ quot_mismatch: PASSED
+✓ def_hole_type_mismatch: PASSED
+✓ simple_kind_mismatch: PASSED
+✓ char_ofnat_issue: PASSED
+✓ simple_multi_nanoda: PASSED
+
+Some tests failed.

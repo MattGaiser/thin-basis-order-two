@@ -1,0 +1,147 @@
++ . /home/lts/tb-comparator/env.sh
+++ export TB=/home/lts/tb-comparator
+++ TB=/home/lts/tb-comparator
+++ export T=/home/lts/tb-comparator/tools
+++ T=/home/lts/tb-comparator/tools
+++ export ELAN_HOME=/home/lts/tb-comparator/tools/elan
+++ ELAN_HOME=/home/lts/tb-comparator/tools/elan
+++ export RUSTUP_HOME=/home/lts/tb-comparator/tools/rustup
+++ RUSTUP_HOME=/home/lts/tb-comparator/tools/rustup
+++ export CARGO_HOME=/home/lts/tb-comparator/tools/cargo
+++ CARGO_HOME=/home/lts/tb-comparator/tools/cargo
+++ export GOPATH=/home/lts/tb-comparator/tools/gopath GOCACHE=/home/lts/tb-comparator/tools/gocache GOMODCACHE=/home/lts/tb-comparator/tools/gopath/pkg/mod GOTOOLCHAIN=local
+++ GOPATH=/home/lts/tb-comparator/tools/gopath
+++ GOCACHE=/home/lts/tb-comparator/tools/gocache
+++ GOMODCACHE=/home/lts/tb-comparator/tools/gopath/pkg/mod
+++ GOTOOLCHAIN=local
+++ export XDG_CACHE_HOME=/home/lts/tb-comparator/tools/xdg-cache
+++ XDG_CACHE_HOME=/home/lts/tb-comparator/tools/xdg-cache
+++ export MATHLIB_CACHE_DIR=/home/lts/tb-comparator/tools/mathlib-cache
+++ MATHLIB_CACHE_DIR=/home/lts/tb-comparator/tools/mathlib-cache
+++ export PATH=/home/lts/tb-comparator/tools/bin:/home/lts/tb-comparator/tools/elan/bin:/home/lts/tb-comparator/tools/cargo/bin:/home/lts/tb-comparator/tools/go/bin:/usr/local/bin:/usr/bin:/bin
+++ PATH=/home/lts/tb-comparator/tools/bin:/home/lts/tb-comparator/tools/elan/bin:/home/lts/tb-comparator/tools/cargo/bin:/home/lts/tb-comparator/tools/go/bin:/usr/local/bin:/usr/bin:/bin
++ cd /home/lts/tb-comparator/src
++ git clone -q https://github.com/Zouuup/landrun
++ cd landrun
++ git log -1 '--format=landrun %H %ci'
+landrun 69e763080fda1da648f19f3c427fa9321f532e7b 2026-12-23 22:58:32 +0000
++ CGO_ENABLED=0
++ go build -o /home/lts/tb-comparator/tools/bin/landrun cmd/landrun/main.go
+go: downloading github.com/urfave/cli/v3 v3.14.0
+go: downloading github.com/landlock-lsm/go-landlock v0.11.2
+go: downloading golang.org/x/sys v0.49.0
+go: downloading kernel.org/pub/linux/libs/security/libcap/psx v1.2.78
++ git clone -q https://github.com/ammkrn/nanoda_lib
++ cd nanoda_lib
++ git log -1 '--format=nanoda %H %ci'
+nanoda 7aa17cf6d5aca6a298db935f5a317076db2d1e25 2026-11-30 02:45:53 -0800
++ CC=/home/lts/tb-comparator/tools/bin/zcc
++ CARGO_TARGET_X86_64_UNKNOWN_LINUX_GNU_LINKER=/home/lts/tb-comparator/tools/bin/zcc
++ cargo build --release
+    Updating crates.io index
+ Downloading crates ...
+  Downloaded autocfg v1.1.0
+  Downloaded cfg-if v1.0.0
+  Downloaded serde_derive v1.0.228
+  Downloaded cpufeatures v0.3.1
+  Downloaded equivalent v1.0.1
+  Downloaded rustc-hash v1.1.0
+  Downloaded itoa v1.0.15
+  Downloaded rand_core v0.10.1
+  Downloaded semver v1.0.27
+  Downloaded quote v1.0.35
+  Downloaded chacha20 v0.10.2
+  Downloaded num-integer v0.1.47
+  Downloaded ryu v1.0.20
+  Downloaded getrandom v0.4.3
+  Downloaded unicode-ident v1.0.12
+  Downloaded num-traits v0.2.19
+  Downloaded proc-macro2 v1.0.103
+  Downloaded serde_core v1.0.228
+  Downloaded serde v1.0.228
+  Downloaded indexmap v2.13.0
+  Downloaded memchr v2.7.6
+  Downloaded rand v0.10.2
+  Downloaded num-bigint v0.5.1
+  Downloaded serde_json v1.0.145
+  Downloaded hashbrown v0.16.1
+  Downloaded syn v2.0.111
+  Downloaded libc v0.2.180
+   Compiling proc-macro2 v1.0.103
+   Compiling unicode-ident v1.0.12
+   Compiling autocfg v1.1.0
+   Compiling serde_core v1.0.228
+   Compiling serde v1.0.228
+   Compiling serde_json v1.0.145
+   Compiling ryu v1.0.20
+   Compiling memchr v2.7.6
+   Compiling equivalent v1.0.1
+   Compiling hashbrown v0.16.1
+   Compiling itoa v1.0.15
+   Compiling semver v1.0.27
+   Compiling rustc-hash v1.1.0
+   Compiling num-traits v0.2.19
+   Compiling indexmap v2.13.0
+   Compiling quote v1.0.35
+   Compiling syn v2.0.111
+   Compiling num-integer v0.1.47
+   Compiling serde_derive v1.0.228
+   Compiling num-bigint v0.5.1
+   Compiling nanoda_lib v0.4.33 (/home/lts/tb-comparator/src/nanoda_lib)
+warning: linker stderr: ignoring deprecated linker optimization setting "1"
+  |
+  = note: `#[warn(linker_messages)]` on by default
+
+warning: `nanoda_lib` (bin "nanoda_bin") generated 1 warning
+    Finished `release` profile [optimized] target(s) in 49.56s
++ cp target/release/nanoda_bin /home/lts/tb-comparator/tools/bin/
++ git clone -q https://github.com/leanprover/lean4export
++ cd lean4export
++ git checkout -q v4.33.0
++ echo leanprover/lean4:v4.33.1
++ git log -1 '--format=lean4export %H %ci'
+lean4export 15f6055e299ad5b89345e533cc2192f4cc00f659 2026-08-10 08:28:36 +0200
++ lake build
+✔ [2/6] Built Export (5.1s)
+✔ [3/6] Built Main (1.9s)
+✔ [4/6] Built Main:c.o (370ms)
+✔ [5/6] Built Export:c.o (5.2s)
+✔ [6/6] Built lean4export:exe (3.8s)
+Build completed successfully (6 jobs).
++ cp .lake/build/bin/lean4export /home/lts/tb-comparator/tools/bin/
++ git status --short
+ M lean-toolchain
++ git clone -q https://github.com/leanprover/comparator
++ cd comparator
++ git log -1 '--format=comparator %H %ci'
+comparator 865edc14486c3388e9225daa971da8e157488c3e 2026-10-14 08:49:09 +0000
++ echo leanprover/lean4:v4.33.1
++ sed -i 's/rev = "master"/rev = "15f6055e299ad5b89345e533cc2192f4cc00f659"/' lakefile.toml
++ sed -i 's/"rev": "5a9a355dc6c5fd82b69058d433e2ae2e8dfbf8fe"/"rev": "15f6055e299ad5b89345e533cc2192f4cc00f659"/; s/"inputRev": "master"/"inputRev": "15f6055e299ad5b89345e533cc2192f4cc00f659"/' lake-manifest.json
++ lake build comparator lean4export
+info: lean4export: cloning https://github.com/leanprover/lean4export
+info: lean4export: checking out revision '15f6055e299ad5b89345e533cc2192f4cc00f659'
+✔ [4/21] Built Comparator.Util (8.2s)
+✔ [5/21] Built Comparator.Util:c.o (1.6s)
+✔ [6/21] Built Export.Parse (11s)
+✔ [7/21] Built Comparator.Axioms (2.1s)
+✔ [8/21] Built Comparator.Axioms:c.o (990ms)
+✔ [9/21] Built Comparator.Compare (1.5s)
+✔ [10/21] Built Comparator (747ms)
+✔ [11/21] Built Comparator:c.o (228ms)
+✔ [12/21] Built Comparator.Compare:c.o (1.3s)
+✔ [13/21] Built Export.Parse:c.o (10s)
+✖ [14/21] Building Main (7.0s)
+trace: .> LEAN_PATH=/home/lts/tb-comparator/src/comparator/.lake/packages/lean4export/.lake/build/lib/lean:/home/lts/tb-comparator/src/comparator/.lake/build/lib/lean /home/lts/tb-comparator/tools/elan/toolchains/leanprover--lean4---v4.33.1/bin/lean /home/lts/tb-comparator/src/comparator/Main.lean -o /home/lts/tb-comparator/src/comparator/.lake/build/lib/lean/Main.olean -i /home/lts/tb-comparator/src/comparator/.lake/build/lib/lean/Main.ilean -c /home/lts/tb-comparator/src/comparator/.lake/build/ir/Main.c --setup /home/lts/tb-comparator/src/comparator/.lake/build/ir/Main.setup.json --json
+error: Main.lean:222:26: Invalid field `replay`: The environment does not contain `Lean.Kernel.Environment.replay`, so it is not possible to project the field `replay` from an expression
+  kernelEnv
+of type `Lean.Kernel.Environment`
+error: Lean exited with code 1
+✔ [17/21] Built Export (26s)
+✔ [18/21] Built Main (2.5s)
+✔ [19/21] Built Main:c.o (495ms)
+✔ [20/21] Built Export:c.o (6.8s)
+✔ [21/21] Built lean4export:exe (5.1s)
+Some required targets logged failures:
+- Main
+error: build failed
